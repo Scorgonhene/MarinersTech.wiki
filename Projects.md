@@ -1,3 +1,3 @@
 List of Mariners Projects
 
-![](MarinersTech/room.png)
+![](https://github.com/Scorgonhene/MarinersTech/room.png)
