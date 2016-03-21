@@ -1,3 +1,3 @@
 List of Mariners Projects
 
-![](room.png)
+![](MarinersTech/room.png)
